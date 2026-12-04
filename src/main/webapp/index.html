@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination System</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f3f6fb; margin: 0; padding: 28px 14px; color: #243247; }
+        .container { max-width: 760px; margin: auto; background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 3px 14px #0001; }
+        h1 { color: #17365d; text-align: center; margin-top: 0; }
+        .subtitle { text-align: center; color: #637083; margin-bottom: 24px; }
+        label { display: block; margin: 8px 0; }
+        .student { margin-bottom: 24px; }
+        input[type=text] { width: 100%; box-sizing: border-box; padding: 11px; border: 1px solid #cbd3df; border-radius: 6px; }
+        fieldset { border: 1px solid #d8deea; border-radius: 8px; margin: 16px 0; padding: 14px 18px; }
+        legend { font-weight: bold; color: #17365d; padding: 0 6px; }
+        button { width: 100%; border: 0; background: #17365d; color: #fff; padding: 13px; border-radius: 7px; font-size: 16px; cursor: pointer; margin-top: 12px; }
+        button:hover { background: #245184; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Online Examination System</h1>
+    <p class="subtitle">Java &amp; Maven Sample Multiple-Choice Examination</p>
+
+    <form action="exam" method="post">
+        <div class="student">
+            <label for="studentName"><strong>Student Name</strong></label>
+            <input type="text" id="studentName" name="studentName" maxlength="80" required placeholder="Enter your name">
+        </div>
+
+        <fieldset>
+            <legend>1. Which keyword is used to create a class in Java?</legend>
+            <label><input type="radio" name="q1" value="a" required> function</label>
+            <label><input type="radio" name="q1" value="b"> class</label>
+            <label><input type="radio" name="q1" value="c"> define</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>2. Which method is the entry point of a Java application?</legend>
+            <label><input type="radio" name="q2" value="a" required> main()</label>
+            <label><input type="radio" name="q2" value="b"> start()</label>
+            <label><input type="radio" name="q2" value="c"> runApp()</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>3. Which tool is used to build a Maven project?</legend>
+            <label><input type="radio" name="q3" value="a" required> Git</label>
+            <label><input type="radio" name="q3" value="b"> Jenkins</label>
+            <label><input type="radio" name="q3" value="c"> Maven</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>4. Which file contains Maven project configuration?</legend>
+            <label><input type="radio" name="q4" value="a" required> web.xml</label>
+            <label><input type="radio" name="q4" value="b"> pom.xml</label>
+            <label><input type="radio" name="q4" value="c"> index.html</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>5. Which server can run a Java Servlet web application?</legend>
+            <label><input type="radio" name="q5" value="a" required> Apache Tomcat</label>
+            <label><input type="radio" name="q5" value="b"> Notepad</label>
+            <label><input type="radio" name="q5" value="c"> Microsoft Paint</label>
+        </fieldset>
+
+        <button type="submit">Submit Examination</button>
+    </form>
+</div>
+</body>
+</html>
